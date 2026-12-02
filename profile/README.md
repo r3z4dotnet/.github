@@ -9,4 +9,4 @@ mains:
 - website: [r3z4.net](https://r3z4.net)
 - repos: [codeberg.org/r3z4](https://codeberg.org/r3z4)
 
-note for github: this is the only github account i have. its my main is a codeberg account
+note for github: this is the only github account i have. my main is a codeberg account
