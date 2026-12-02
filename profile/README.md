@@ -2,7 +2,7 @@
 
 alt account for
 - github only contributions
-- depreciated projects / disposable software i make
+- depreciated projects / disposable software
 - vibe coded projects codeberg does not allow
 
 mains:
