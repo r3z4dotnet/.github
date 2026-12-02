@@ -1,4 +1,4 @@
-# this is my main account
+# this is not my main account
 
 this is for for
 - github only stuff
