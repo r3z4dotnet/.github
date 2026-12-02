@@ -1,11 +1,11 @@
 # this is not my main account
 
-this is for for
+this account is for
 - github only stuff
 - depreciated projects / disposable software
 - vibe coded projects codeberg does not allow
 
-mains:
+mains
 - website: [r3z4.net](https://r3z4.net)
 - repos: [codeberg.org/r3z4](https://codeberg.org/r3z4)
 
